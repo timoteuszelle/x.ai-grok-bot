@@ -53,16 +53,16 @@ let
   # Pinned from the stable download manifest:
   # https://api2.cursor.sh/updates/api/download/stable/linux-x64/sand
   # https://api2.cursor.sh/updates/api/download/stable/linux-arm64/sand
-  version = "1.13.1";
-  commit = "18375552e40bd4e76c99b1e8d21b82c39d0a7ba6";
+  version = "1.14.0";
+  commit = "ca06e62d39cec89bf1a79e14035cdf8ff12a959e";
   artifacts = {
     x86_64-linux = {
-      url = "https://downloads.cursor.com/grokbot/stable/18375552e40bd4e76c99b1e8d21b82c39d0a7ba6/linux/x64/grok-bot_1.13.1_amd64.deb";
-      hash = "sha256-pXfU+NK4cc0esOTFsrluBMoP2nftNxH1yxbdcsU5P+s=";
+      url = "https://downloads.cursor.com/grokbot/stable/ca06e62d39cec89bf1a79e14035cdf8ff12a959e/linux/x64/grok-bot_1.14.0_amd64.deb";
+      hash = "sha256-3GGLAp9you1sUm6aoFG/vd6TPsgYgyIrkuEMvNQjbVU=";
     };
     aarch64-linux = {
-      url = "https://downloads.cursor.com/grokbot/stable/18375552e40bd4e76c99b1e8d21b82c39d0a7ba6/linux/arm64/grok-bot_1.13.1_arm64.deb";
-      hash = "sha256-7yaOGyWx4gNgDM4nQ9AscdbcZWnEKSa90RGLoiqcm3Y=";
+      url = "https://downloads.cursor.com/grokbot/stable/ca06e62d39cec89bf1a79e14035cdf8ff12a959e/linux/arm64/grok-bot_1.14.0_arm64.deb";
+      hash = "sha256-36EgL3Uj/dFJR1g8O+E++w7yeetDUSmJhHs6moBXO7c=";
     };
   };
   artifact =
